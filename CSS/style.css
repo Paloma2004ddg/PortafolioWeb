@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root { --bs-font-sans-serif: 'Manrope', system-ui, sans-serif; --accent: #2dd4bf; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+body { background: #0b1120; }
+
+body[data-bs-theme='light'] { background: #f8fafc; }
+.navbar-blur { background: rgba(11, 17, 32, .88); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(148, 163, 184, .15); }
+body[data-bs-theme='light'] .navbar-blur { background: rgba(248, 250, 252, .9); }
+.navbar-brand { font-size: 1.6rem; letter-spacing: -.09em; }
+.nav-link { font-weight: 600; }
+.nav-link:hover, .nav-link:focus { color: var(--bs-info) !important; }
+.hero { min-height: 100vh; padding-top: 76px; background: radial-gradient(circle at 50% 35%, rgba(45, 212, 191, .15), transparent 32rem); }
+.letter-spacing { letter-spacing: .13em; font-size: .78rem; }
+.section-alt { background: rgba(30, 41, 59, .4); }
+body[data-bs-theme='light'] .section-alt { background: #eaf1f7; }
+.profile-image { width: min(300px, 80vw); aspect-ratio: 1; object-fit: cover; border-radius: 50%; border: 5px solid var(--bs-info); }
+.card { border-color: rgba(148, 163, 184, .2); box-shadow: 0 8px 25px rgba(0, 0, 0, .12); }
+.skill-card { transition: transform .25s ease, border-color .25s ease; }
+.skill-card:hover, .project-card:hover { transform: translateY(-6px); border-color: var(--bs-info); }
+.skill-icon { color: var(--bs-info); font-size: 2rem; font-weight: 800; margin-bottom: .8rem; }
+.project-card { transition: transform .25s ease, border-color .25s ease; }
+.project-image { height: 230px; object-fit: cover; }
+.btn-info { color: #062b2a; font-weight: 700; }
+.form-control { padding: .7rem .8rem; }
+@media (max-width: 991.98px) { .navbar-nav { padding: 1rem 0; } }
